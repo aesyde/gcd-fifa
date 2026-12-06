@@ -1,4 +1,4 @@
-# Tugas Besar: Analisis Kompleksitas Algoritma (FPB / GCD - Algoritma Euclidean)
+(FPB / GCD - Algoritma Euclidean)
 
 Repository ini berisi implementasi dan analisis kompleksitas algoritma **FPB / Greatest Common Divisor (GCD)** menggunakan **Algoritma Euclidean** untuk menyederhanakan rasio statistik pertandingan (seperti rasio gol per pertandingan) antar pemain/tim pada dataset FIFA Players Stats.
 
