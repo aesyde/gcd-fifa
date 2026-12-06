@@ -2,7 +2,7 @@
 
 Repository ini berisi implementasi dan analisis kompleksitas algoritma **FPB / Greatest Common Divisor (GCD)** menggunakan **Algoritma Euclidean** untuk menyederhanakan rasio statistik pertandingan (seperti rasio gol per pertandingan) antar pemain/tim pada dataset FIFA Players Stats.
 
-## Anggota Kelompok
+## Anggota Tim
 * **Fahrul Redho** (`103012680008`)
 * **Muhammad Daffa Ramadhan** (`103012680027`)
 
