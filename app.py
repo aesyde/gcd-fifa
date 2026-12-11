@@ -94,6 +94,11 @@ if df is not None:
     with col3:
         jumlah_tampil = st.slider("Jumlah Baris Tabel", min_value=5, max_value=50, value=15)
 
+    # Validasi jika atribut A dan B sama
+    if col_a == col_b:
+        st.warning("Atribut Statistik A dan Atribut Statistik B tidak boleh sama. Silakan pilih dua atribut yang berbeda.")
+        st.stop()
+
     clean_df = df[["Name", "Club", col_a, col_b]].dropna().copy()
     clean_df[col_a] = clean_df[col_a].astype(int)
     clean_df[col_b] = clean_df[col_b].astype(int)
