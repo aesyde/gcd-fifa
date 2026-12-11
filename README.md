@@ -2,6 +2,7 @@
 
 Aplikasi web berbasis **Python** dan **Streamlit** untuk menyederhanakan rasio statistik pemain pada dataset FIFA menggunakan **Algoritma Euclidean (FPB / GCD)** versi **Iteratif** dan **Rekursif**, sekaligus membandingkan waktu eksekusi (*running time*) keduanya pada berbagai ukuran input $n$.
 
+* **Live Demo Aplikasi:** [gcd-fifa-f3kahbea8suzvwhpytm9gj.streamlit.app](https://gcd-fifa-f3kahbea8suzvwhpytm9gj.streamlit.app/)
 * **Mata Kuliah:** Analisis Kompleksitas Algoritma
 * **Kelas:** IF-50-EXT01
 * **Dosen Pengampu:** OCH
